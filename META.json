@@ -1,0 +1,63 @@
+{
+  "category": "miscellaneous",
+  "created_date": "2025-09-15T22:48:57.507329",
+  "default_ports": [
+    80,
+    443,
+    9200
+  ],
+  "dependencies": [
+    "java-11-openjdk"
+  ],
+  "description": "elasticsearch-oss is a free and open-source search and analytics engine. Elasticsearch provides distributed RESTful search and analytics",
+  "difficulty_level": "intermediate",
+  "documentation_url": "https://howtomgr.github.io/miscellaneous/elasticsearch_oss",
+  "estimated_setup_time": "15-30 minutes",
+  "features": [
+    "multi-os-support",
+    "comprehensive-documentation",
+    "security-hardening",
+    "performance-optimization",
+    "backup-restore-procedures",
+    "troubleshooting-guides"
+  ],
+  "guide_path": "/miscellaneous/elasticsearch_oss",
+  "installation_methods": [
+    "native-packages",
+    "source-compilation"
+  ],
+  "last_updated": "2025-09-15T22:48:57.507357",
+  "license": "Open Source",
+  "maintenance_status": "active",
+  "name": "elasticsearch_oss",
+  "repository_url": "https://github.com/howtomgr/elasticsearch_oss",
+  "spec_version": "2.0",
+  "subcategory": "miscellaneous",
+  "supported_os": [
+    "rhel",
+    "centos",
+    "rocky",
+    "almalinux",
+    "debian",
+    "ubuntu",
+    "arch",
+    "alpine",
+    "opensuse",
+    "sles",
+    "macos",
+    "freebsd",
+    "windows"
+  ],
+  "tags": [
+    "miscellaneous",
+    "containerization",
+    "observability",
+    "data-storage",
+    "networking",
+    "security",
+    "data-protection"
+  ],
+  "title": "elasticsearch-oss Installation Guide",
+  "version": "1.0.0",
+  "website_url": "https://howtomgr.github.io/miscellaneous/elasticsearch_oss"
+}
